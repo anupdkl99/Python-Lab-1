@@ -3,6 +3,12 @@
 
 This repository contains 30 Python programs completed as part of my Python programming practice.
 
+
+The following image contains the original questions provided for this assignment :
+
+![Assignment Questions](images/assignment-question.png)
+
+
 ## Topics Covered
 
 - Conditional Statements
